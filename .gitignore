@@ -29,3 +29,5 @@ venv/
 /Start-Jupyter.cmd
 
 **/iceberg-proposal
+
+/netflix-late-data
